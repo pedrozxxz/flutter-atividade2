@@ -33,10 +33,11 @@ class _HomePageState extends State<HomePage> {
         backgroundColor: Colors.blue,
       ),
       body: Container(
+        // Aqui é onde a imagem ou cor vai aparecer
         decoration: BoxDecoration(
           image: isFollowing
-              ? DecorationImage(
-                  image: AssetImage('assets/images/fundo-seguindo.jpeg'),
+              ? const DecorationImage(
+                  image: NetworkImage('https://picsum.photos/800/600'), // Imagem da internet para teste
                   fit: BoxFit.cover,
                 )
               : null,
